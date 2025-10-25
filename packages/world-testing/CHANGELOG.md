@@ -1,5 +1,18 @@
 # @workflow/world-testing
 
+## 4.0.1-beta.3
+
+### Patch Changes
+
+- Updated dependencies [d3a4ed3]
+- Updated dependencies [d3a4ed3]
+- Updated dependencies [7dad974]
+- Updated dependencies [7868434]
+- Updated dependencies [d3a4ed3]
+  - @workflow/world@4.0.1-beta.2
+  - workflow@4.0.1-beta.3
+  - @workflow/cli@4.0.1-beta.3
+
 ## 4.0.1-beta.2
 
 ### Patch Changes
